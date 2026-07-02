@@ -23,13 +23,5 @@ const cart = [
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos. Lorem ipsum dolor sit amet consectetur adipisicing elit.",
   },
-  // {
-  //   id: 4,
-  //   name: "Lotto Yellow ",
-  //   price: 39.9,
-  //   image: "/lotto.webp",
-  //   description:
-  //     "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos. Lorem ipsum dolor sit amet consectetur adipisicing elit.",
-  // },
 ];
 export default cart;
